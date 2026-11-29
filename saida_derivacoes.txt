@@ -1,0 +1,5 @@
+Palavra: eps
+S0 => eps [S0 -> eps]
+
+Palavra: a
+S0 => a [S0 -> a]
