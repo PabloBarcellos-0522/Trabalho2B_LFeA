@@ -1,6 +1,0 @@
-Variáveis: S0
-Terminais: a eps
-Símbolo inicial: S0
-Transições:
-S0 eps
-S0 a
